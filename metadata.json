@@ -1,0 +1,7 @@
+{
+  "name": "Gitabitan - Bengali Café & Restaurant",
+  "description": "A luxury dining experience celebrating Bengali heritage, Zamindari hospitality, and Rabindrik elegance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
